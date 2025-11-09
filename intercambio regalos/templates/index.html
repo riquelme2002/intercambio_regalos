@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intercambio de Regalos 🎁</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="card">
+  <h1>Intercambio de Regalos 🎁</h1>
+  <p>Escribe tu nombre exactamente como fue registrado:</p>
+  <input type="text" id="nameInput" placeholder="Tu nombre...">
+  <button id="verBtn">Ver a quién me tocó</button>
+  <p id="loading">⏳ Esperando resultado...</p>
+  <p id="rascarMsg">🎯 Rasca para ver quién te tocó</p>
+
+  <div id="scratchContainer">
+    <div id="hiddenText"></div>
+    <canvas id="scratchCanvas"></canvas>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
